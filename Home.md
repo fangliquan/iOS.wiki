@@ -30,7 +30,7 @@ nonnull
  @property(nonatomic, strong) NSString * __nonnull temp3;
 */
 
-###########################泛型
+泛型
 @property(nonatomic, strong) NSMutableArray<NewsInfo *> *mutableArray;
 /**
  *  泛型：限制类型
@@ -64,6 +64,9 @@ nonnull
     // iosP = p;
     //
     iosP.language =[IOS alloc];
+
+
+
 **### __kindof关键字**
 /**
  *  __kindof ：表示当前类或者子类
